@@ -1,0 +1,17 @@
+.chief_header{
+    background-color: #1f2937;
+    flex-direction: row;
+    align-items: stretch;
+    display: flex;
+}
+.chief_header .header{
+    display: flex;
+    font-size: 24px;
+    color:#f9faf8;
+    justify-items: space-around;
+}
+.chief_header a{
+    font-size: 18px;
+    color: #e5e7eb;
+
+}
