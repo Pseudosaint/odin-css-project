@@ -1,17 +1,76 @@
-.chief_header{
-    background-color: #1f2937;
-    flex-direction: row;
-    align-items: stretch;
-    display: flex;
+#first{
+    background-color: #1f2937;  
 }
-.chief_header .header{
+#first #header{
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border:0px;
+    margin:0px;
+}
+#first #header #headerlogo{
     font-size: 24px;
-    color:#f9faf8;
-    justify-items: space-around;
+    color:#f9faf8
 }
-.chief_header a{
+#first #header .hlink{
+    color:#e5e7eb;
+    padding: 20px;
     font-size: 18px;
-    color: #e5e7eb;
+}
 
+#first #firstpartf{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+#first #htext{
+    display: block;
+}
+
+#first #htext h1{
+    font-size: 48px;
+    color:#f9faf8;
+    font-weight: 900;
+    align-items: center;
+}
+#first #htext p{
+    font-size: 18px;
+    color:#e5e7eb;
+}
+
+#first #htext button{
+    background-color: #3882f6;
+    color: #f9faf8;
+    border: none;
+    padding:10px;
+    size-adjust:20px;
+}
+
+#first #grayplaceholder{
+    display: flex;
+    background-color: gray;
+    color: #f9faf8;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+/*second section*/
+
+#second #like_something{
+    display: flex;
+}
+
+#second h2{
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    color: #1f2937;
+    weight: 900;
+}
+
+#second div{
+   display: flex;
+   justify-content: space-evenly;
 }
