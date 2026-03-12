@@ -1,3 +1,8 @@
+*{
+    src: url(https://fonts.google.com/specimen/Roboto);
+    font-family: 'Roboto';
+}
+
 #first{
     background-color: #1f2937;  
 }
@@ -42,7 +47,10 @@
 #first #htext button{
     background-color: #3882f6;
     color: #f9faf8;
-    border: none;
+    border: 3px;
+    border-style: solid;
+    border-color: #f9faf8;
+    border-radius: 4px;
     padding:10px;
     size-adjust:20px;
 }
@@ -70,7 +78,72 @@
     weight: 900;
 }
 
-#second div{
+#second #like_something{
    display: flex;
    justify-content: space-evenly;
+}
+
+#second #like_something .imagething{
+    padding: 50px;
+    align-items: center;
+}
+
+#second #like_something .imagething img{
+    border:#3882f6;
+    border-style: solid;
+    border-radius: 4px;
+    border-width: 10px;
+}
+
+#second #like_something .imagething p{
+    justify-content: center;
+}
+
+#third{
+    background-color: #e5e7eb;
+    display: flex;
+}
+
+#third h2{
+    font-size:36px;
+    font-weight: 300;
+    justify-content: space-around;
+    margin:100px
+}
+
+#third h3{
+    flex-wrap: wrap;
+    margin:20px;
+    justify-self: flex-end;
+    align-self: flex-end;
+}
+
+#fourth #calltoaction{
+    display: flex;
+    background-color: #3882f6;
+    justify-content: space-around;
+    padding:50px
+}
+
+#fourth #calltoaction #textpart{
+    color:#f9faf8;
+}
+
+#fourth #calltoaction button{
+    padding:20px;
+    color:#f9faf8;
+    background-color:#3882f6;
+    size-adjust:20px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #f9faf8;
+    border-radius: 4px;
+}
+
+#footer{
+    display: flex;
+    background-color: #1f2937;
+    color: #e5e7eb;
+    padding: 30px;
+    justify-content: center;
 }
