@@ -85,6 +85,7 @@
 
 #second #like_something .imagething{
     padding: 50px;
+    justify-content: space-around;
     align-items: center;
 }
 
@@ -114,6 +115,7 @@
 #third h3{
     flex-wrap: wrap;
     margin:20px;
+    padding:20px;
     justify-self: flex-end;
     align-self: flex-end;
 }
